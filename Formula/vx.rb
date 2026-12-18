@@ -1,15 +1,15 @@
 class Vx < Formula
   desc "Inspect and clean packages, caches and build artifacts"
   homepage "https://github.com/tranvix0910/vixist"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://github.com/tranvix0910/vixist/releases/download/v0.1.0/vx-v0.1.0-aarch64-apple-darwin.tar.gz"
-    sha256 "7de795182c988b1be1fd78fcc74f46fbead2daab54777b24f4b5e3320f7822e5"
+    url "https://github.com/tranvix0910/vixist/releases/download/v0.2.0/vx-v0.2.0-aarch64-apple-darwin.tar.gz"
+    sha256 "9512945ee92bed05739111cd9ac8c2eeb03650666f810667a7e1facfa8066c36"
   else
-    url "https://github.com/tranvix0910/vixist/releases/download/v0.1.0/vx-v0.1.0-x86_64-apple-darwin.tar.gz"
-    sha256 "aeec3a0777f2c91f93c6d861bcc1c7905b42093066a3d7ce8a91c033632644ab"
+    url "https://github.com/tranvix0910/vixist/releases/download/v0.2.0/vx-v0.2.0-x86_64-apple-darwin.tar.gz"
+    sha256 "701695753a65122bb84209dfe7ce79603a486c3b74a0e1c5d1507f4ada83506f"
   end
 
   def install
