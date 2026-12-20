@@ -1,8 +1,8 @@
 cask "vixist" do
-  version "0.3.1"
-  sha256 "15c8aa4559d227b5e02ecb8f3f742526ffc90259bc4e665e5aad1faf30ce8974"
+  version "0.3.2"
+  sha256 "f7189a282a85d57aa30d3c736b540ae190c369a72c47a1b4a65a9651241e3ffc"
 
-  url "https://github.com/tranvix0910/vixist/releases/download/v0.3.1/Vixist_#{version}_universal.dmg"
+  url "https://github.com/tranvix0910/vixist/releases/download/v0.3.2/Vixist_#{version}_universal.dmg"
   name "Vixist"
   desc "Inspect and clean packages, caches and build artifacts"
   homepage "https://github.com/tranvix0910/vixist"
