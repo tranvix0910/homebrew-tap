@@ -23,8 +23,9 @@ cask "ferry" do
   ]
 
   caveats <<~CAVEATS
-    Ferry is not notarized by Apple. On first launch macOS will block it:
-    open System Settings > Privacy & Security and click "Open Anyway".
+    Ferry is not notarized by Apple, so macOS blocks the app and kills the
+    ferry CLI (exit 137) until you clear the quarantine flag:
+      xattr -dr com.apple.quarantine /Applications/Ferry.app
 
     SSM features need the AWS CLI v2 and the Session Manager plugin:
       brew install awscli
