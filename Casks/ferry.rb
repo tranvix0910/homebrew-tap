@@ -1,6 +1,6 @@
 cask "ferry" do
-  version "0.4.1"
-  sha256 "ed61c17ec24e553273eeae1f82e282e48e57620b3f73d768fbc0eba7e5fd47a2"
+  version "0.5.0"
+  sha256 "3f5936752d0dddc3e972337bcb28805086fefc53097ab402adb91dd7a72cb4b5"
 
   url "https://github.com/tranvix0910/ferry/releases/download/v#{version}/Ferry-#{version}.dmg"
   name "Ferry"
